@@ -4,6 +4,9 @@
 |---|---|
 | `segmentation_aware_recommender.ipynb` | Full experiment (Colab: Runtime > Run all) |
 | `outputs/` | Tables, charts, checks and `artefacts.json` from the last run |
+| `paper` | papers contains important literature review papers |
+| `dataset` | It contains the dataset used in this application |
+| `diagrams` | It contains all the draw.io images,results images and other diagrams |
 | `streamlit/` | Streamlit app (`pip install -r requirements.txt`, `streamlit run app.py`) |
 | `api.py` | FastAPI service (`uvicorn api:app`), reads `outputs/artefacts.json` |
 | `recmetrics.py` | Metric functions |

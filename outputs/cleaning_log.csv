@@ -1,0 +1,8 @@
+step,rows_left,rows_removed
+raw,541909,0
+purchases reversed by a cancellation,539621,2288
+cancelled invoices,530333,9288
+missing CustomerID,395636,134697
+non-product stock codes,394121,1515
+quantity or price <= 0,394088,33
+duplicate rows,388937,5151

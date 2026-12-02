@@ -1,0 +1,23 @@
+,passed
+validation: history before cut-off,True
+validation: relevant items are new,True
+test: history before cut-off,True
+test: relevant items are new,True
+RFM built from history customers only,True
+recency is non-negative,True
+every segment >= 2% of customers,True
+random: 20 unique items per list,True
+random: no previously bought items,True
+random: items in catalogue,True
+global popularity: 20 unique items per list,True
+global popularity: no previously bought items,True
+global popularity: items in catalogue,True
+recent popularity (30d): 20 unique items per list,True
+recent popularity (30d): no previously bought items,True
+recent popularity (30d): items in catalogue,True
+segment-aware (kmeans): 20 unique items per list,True
+segment-aware (kmeans): no previously bought items,True
+segment-aware (kmeans): items in catalogue,True
+segment-aware (ward): 20 unique items per list,True
+segment-aware (ward): no previously bought items,True
+segment-aware (ward): items in catalogue,True
